@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uğur Tekler - Kişisel Site</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #4e54c8, #8f94fb);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      padding: 50px 0;
+    }
+    h1 {
+      font-size: 3em;
+    }
+    p {
+      font-size: 1.2em;
+    }
+    button {
+      background-color: white;
+      color: #4e54c8;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1em;
+    }
+    button:hover {
+      background-color: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Merhaba, ben Uğur Tekler 👋</h1>
+    <p>İlk web siteme hoş geldiniz!</p>
+    <button onclick="alert('Tebrikler! İlk butonuna tıkladın 🎉')">Tıkla Bakalım</button>
+  </header>
+</body>
+</html>
